@@ -9,4 +9,3 @@ It also adds a coordinating skill and repository validation and installation hel
 
 The installed source snapshot did not include an upstream repository URL or license file.
 No upstream authorship or new license grant is asserted here.
-This repository is intended for private use under the owner's existing rights to the source materials.

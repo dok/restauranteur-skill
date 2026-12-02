@@ -1,6 +1,6 @@
 # Restauranteur Skill
 
-A private food and beverage adaptation of the founder skill pack for restaurants, cafés, bars, bakeries, food trucks, pop-ups, and catering businesses.
+A food and beverage adaptation of the founder skill pack for restaurants, cafés, bars, bakeries, food trucks, pop-ups, and catering businesses.
 It supports new concepts and existing operators, from guest demand and menu pricing through staffing, operations, opening, and a compiled business plan.
 
 ## Use
