@@ -1,0 +1,75 @@
+{
+  "business": "Example Neighborhood Cafe - fictional assumptions, not supplier quotes",
+  "unit": "guest check",
+  "currency": "USD",
+  "price": 12.5,
+  "variable": [
+    {
+      "label": "Weighted recipe ingredients after prep yield and recorded waste",
+      "cost": 3.1
+    },
+    {
+      "label": "Weighted takeaway packaging",
+      "cost": 0.25
+    },
+    {
+      "label": "Weighted payment transaction fee",
+      "cost": 0.15,
+      "rate": 0.025
+    },
+    {
+      "label": "Weighted delivery commission",
+      "cost": 0,
+      "rate": 0.03
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Scheduled staff including payroll burden",
+      "cost": 13500
+    },
+    {
+      "label": "Working-owner replacement pay",
+      "cost": 4500
+    },
+    {
+      "label": "Rent and occupancy",
+      "cost": 5000
+    },
+    {
+      "label": "Utilities, insurance, software and maintenance",
+      "cost": 2000
+    }
+  ],
+  "startup": [
+    {
+      "label": "Lease deposits and opening working capital",
+      "cost": 12000
+    },
+    {
+      "label": "Fit-out, equipment and professional setup",
+      "cost": 55000
+    },
+    {
+      "label": "Opening inventory, training and launch costs",
+      "cost": 8000
+    }
+  ],
+  "days_per_month": 26,
+  "capacity_per_day": 220,
+  "plan_per_day": 180,
+  "ramp_per_day": [
+    90,
+    110,
+    130,
+    145,
+    155,
+    165,
+    175,
+    180,
+    180,
+    185,
+    190,
+    190
+  ]
+}

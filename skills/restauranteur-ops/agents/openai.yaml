@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Operations"
+  short_description: "Plan staffing, prep, and consistent service"
+  default_prompt: "Use $restauranteur-ops to help with my food and beverage business."

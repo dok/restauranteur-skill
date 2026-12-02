@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Launch"
+  short_description: "Plan a paid pilot and a practical opening"
+  default_prompt: "Use $restauranteur-launch to help with my food and beverage business."

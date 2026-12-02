@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Pricing"
+  short_description: "Test menu prices against demand and costs"
+  default_prompt: "Use $restauranteur-pricing to help with my food and beverage business."

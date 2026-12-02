@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Competitors"
+  short_description: "Map local menus and guest alternatives"
+  default_prompt: "Use $restauranteur-competitors to help with my food and beverage business."

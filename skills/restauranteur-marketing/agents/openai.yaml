@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Marketing"
+  short_description: "Attract and retain local guests profitably"
+  default_prompt: "Use $restauranteur-marketing to help with my food and beverage business."

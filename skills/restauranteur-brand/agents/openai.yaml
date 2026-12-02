@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Brand"
+  short_description: "Shape a memorable food and beverage brand"
+  default_prompt: "Use $restauranteur-brand to help with my food and beverage business."

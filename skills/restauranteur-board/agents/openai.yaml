@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Board"
+  short_description: "Pressure-test a food and beverage concept"
+  default_prompt: "Use $restauranteur-board to help with my food and beverage business."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur CFO"
+  short_description: "Model restaurant contribution and break-even"
+  default_prompt: "Use $restauranteur-cfo to help with my food and beverage business."

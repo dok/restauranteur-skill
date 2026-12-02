@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur"
+  short_description: "Plan and improve a food and beverage business"
+  default_prompt: "Use $restauranteur to assess my food and beverage business and choose the next useful step."

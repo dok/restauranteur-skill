@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Business Plan"
+  short_description: "Compile evidence and projected economics"
+  default_prompt: "Use $restauranteur-plan to help with my food and beverage business."

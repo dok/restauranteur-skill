@@ -1,0 +1,64 @@
+{
+  "business": "Juniper Caf\u00e9 (fictional example)",
+  "target": "People choosing a weekday breakfast pickup within a ten-minute walk",
+  "where": "Fictional neighborhood, to replace with the actual catchment",
+  "age": [
+    24,
+    38
+  ],
+  "segments": [
+    {
+      "name": "Morning commuters",
+      "share": 0.5,
+      "income": [
+        40000,
+        90000
+      ]
+    },
+    {
+      "name": "Nearby workers",
+      "share": 0.35,
+      "income": [
+        40000,
+        110000
+      ]
+    },
+    {
+      "name": "Local morning visitors",
+      "share": 0.15,
+      "income": [
+        25000,
+        80000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Routine pickup",
+      "share": 0.5,
+      "how": "Prioritizes a dependable drink and a short queue before work."
+    },
+    {
+      "name": "Value comparison",
+      "share": 0.3,
+      "how": "Compares the full order price including milk swaps."
+    },
+    {
+      "name": "Occasional treat",
+      "share": 0.2,
+      "how": "Wants a pleasant drink without committing to a daily visit."
+    }
+  ],
+  "objections": [
+    "My usual caf\u00e9 is on my route",
+    "Will the queue make me late?",
+    "Does the milk swap cost extra?",
+    "The price is high for a daily habit"
+  ],
+  "habits": [
+    "you have ten minutes before the bus arrives",
+    "you buy breakfast near work twice a week"
+  ],
+  "currency": "USD",
+  "context": "Fictional neighborhood caf\u00e9, weekday 7-10am pickup, one adult ordering one 12oz latte; ten-minute total visit budget; milk alternatives requested, no allergen-free guarantee."
+}

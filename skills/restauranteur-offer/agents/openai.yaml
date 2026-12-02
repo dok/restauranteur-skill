@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Offer"
+  short_description: "Build deliverable menus and guest promises"
+  default_prompt: "Use $restauranteur-offer to help with my food and beverage business."

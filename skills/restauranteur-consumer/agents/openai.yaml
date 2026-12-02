@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restauranteur Guest Panel"
+  short_description: "Explore guest objections with simulations"
+  default_prompt: "Use $restauranteur-consumer to help with my food and beverage business."
