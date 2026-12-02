@@ -22,6 +22,7 @@ def generated_files(root):
     metadata.update(displayName=interface["displayName"])
     marketplace = {
         "name": "dok-restauranteur",
+        "description": manifest["description"],
         "owner": manifest["author"],
         "plugins": [{"name": manifest["name"], "source": "./"}],
     }
