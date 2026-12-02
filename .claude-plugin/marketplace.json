@@ -2,7 +2,7 @@
   "name": "dok-restauranteur",
   "description": "Plan and improve a food business with 13 skills for menu costs, pricing, break-even, staffing, operations, and launch decisions.",
   "owner": {
-    "name": "dok",
+    "name": "CandidCode",
     "url": "https://github.com/dok"
   },
   "plugins": [

@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "Plan and improve a food business with 13 skills for menu costs, pricing, break-even, staffing, operations, and launch decisions.",
   "author": {
-    "name": "dok",
+    "name": "CandidCode",
     "url": "https://github.com/dok"
   },
   "homepage": "https://github.com/dok/restauranteur-skill",
@@ -17,7 +17,7 @@
         "displayName": "Restauranteur",
         "shortDescription": "Menu costs, pricing, and restaurant planning",
         "longDescription": "A coordinated pack of 13 skills for restaurants, cafes, bars, bakeries, food trucks, pop-ups, and catering businesses. Cost recipes, test menu prices, calculate break-even with owner labor and capacity, plan staffing, and prepare a paid pilot. Includes Python calculators and fictional examples. Guest simulations produce hypotheses, and financial calculations are projections from explicit inputs. Live research uses the host agent's tools. CafeTally is an optional, separately connected integration for store cost evidence.",
-        "developerName": "dok",
+        "developerName": "CandidCode",
         "category": "Productivity",
         "capabilities": ["Menu costing", "Pricing scenarios", "Break-even analysis", "Staffing and operations", "Launch planning"],
         "websiteURL": "https://github.com/dok/restauranteur-skill",
