@@ -14,10 +14,11 @@ class InstallerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             destination = Path(temp) / "skills"
             rows = installer.inventory(destination)
-            self.assertEqual(installer.install(rows), 12)
+            self.assertEqual(installer.install(rows), 13)
             self.assertEqual(installer.install(installer.inventory(destination)), 0)
             cfo = destination / "restauranteur-cfo" / "unit_economics.py"
             self.assertTrue(cfo.is_file())
+            self.assertTrue((destination / "restauranteur-cogs" / "SKILL.md").is_file())
             plan = destination / "restauranteur-plan"
             self.assertTrue((plan / ".." / "restauranteur-cfo" / "unit_economics.py").is_file())
 

@@ -8,6 +8,9 @@ description: Set menu, beverage, bundle or catering prices using portion costs, 
 Read `restauranteur/idea.md`, `restauranteur/competitors.md`, `restauranteur/numbers.json` and any actual sales or guest research.
 Define the unit, portion, currency and tax treatment before comparing prices.
 A drink price, an average order and an average guest cover are different units.
+Use the [COGS skill](../restauranteur-cogs/SKILL.md) when portion costs or purchase evidence are missing, stale, or disputed.
+Read `restauranteur/cogs.md` and its source ledger before reusing CafeTally costs; preserve the variation, recipe version, cost date, and completeness status.
+Do not use a partial cost estimate to claim a complete margin or a safe minimum price.
 
 ## Compare guest value and contribution
 

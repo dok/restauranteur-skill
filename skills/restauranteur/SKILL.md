@@ -27,6 +27,7 @@ Do not load or run the entire pack for a small task.
 | Does the concept deserve a pilot or further investment? | [restauranteur-board](../restauranteur-board/SKILL.md) |
 | What competes for this guest, occasion, and local catchment? | [restauranteur-competitors](../restauranteur-competitors/SKILL.md) |
 | What guest objections and service expectations should we test? | [restauranteur-consumer](../restauranteur-consumer/SKILL.md) |
+| What do recipes cost, and does purchase and inventory evidence support the COGS? | [restauranteur-cogs](../restauranteur-cogs/SKILL.md) |
 | What menu prices, sizes, or bundles should we test? | [restauranteur-pricing](../restauranteur-pricing/SKILL.md) |
 | How should the menu offer and guest experience change? | [restauranteur-offer](../restauranteur-offer/SKILL.md) |
 | Can contribution, labor, occupancy, and volume support the business? | [restauranteur-cfo](../restauranteur-cfo/SKILL.md) |
@@ -36,7 +37,7 @@ Do not load or run the entire pack for a small task.
 | What must happen before a pilot, soft opening, or rollout? | [restauranteur-launch](../restauranteur-launch/SKILL.md) |
 | What does the evidence imply, and what remains unresolved? | [restauranteur-plan](../restauranteur-plan/SKILL.md) |
 
-For a new concept, a useful sequence is board, competitors, optional simulated guest panel, pricing and offer, CFO, marketing and brand, operations, paid pilot and launch, then plan.
+For a new concept, a useful sequence is board, competitors, optional simulated guest panel, COGS, pricing and offer, CFO, marketing and brand, operations, paid pilot and launch, then plan.
 For an operating venue, begin with the owner's bottleneck and observed data; do not force a launch workflow.
 Iterate pricing, staffing, capacity, and economics together when an assumption changes.
 
@@ -51,10 +52,13 @@ Keep a source ledger beside the numbers and distinguish modeled operating profit
 Use current local primary sources for supplier prices, fees, labor rules, permits, food safety, alcohol licensing, and regulated claims when they matter to the task.
 Do not turn generic guidance into a claim that a specific venue is compliant.
 Use connected business tools when available and authorized; otherwise work from exports and user-provided records.
+Use `$restauranteur-cogs` for CafeTally recipe calculations, receipt linkage, and period cost evidence before changing pricing or financial assumptions.
+Keep current recipe cost, modeled sales-weighted cost, cash purchases, and inventory-based period COGS distinct, including source dates and incomplete coverage.
+Keep private store records and generated business reports in the owner's business workspace, outside this public skill-source repository.
 Planning alone does not authorize orders, payments, customer messages, menu publication, or live POS changes.
 
 Companion scripts use Python 3 and the standard library.
 Resolve each script from the actual installed skill folder instead of relying on a host-specific variable.
-Keep all 12 skill directories together so sibling references resolve.
+Keep all 13 skill directories together so sibling references resolve.
 
 End with the decision, its strongest evidence, the unresolved assumption that matters most, and one concrete next step.

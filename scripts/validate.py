@@ -13,8 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def validate():
     errors = []
     skills = sorted((ROOT / "skills").glob("*/SKILL.md"))
-    if len(skills) != 12:
-        errors.append(f"Expected the coordinating skill and 11 companions, found {len(skills)}.")
+    if len(skills) != 13:
+        errors.append(f"Expected the coordinating skill and 12 companions, found {len(skills)}.")
     for path in skills:
         text = path.read_text()
         match = re.match(r"\A---\n(.*?)\n---\n", text, re.S)

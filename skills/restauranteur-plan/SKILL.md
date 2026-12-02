@@ -48,6 +48,9 @@ python3 skills/restauranteur-plan/compile.py --dir restauranteur
 
 The compiler creates `restauranteur/business-plan.md` and lists missing sections.
 It includes authored source sections, the numerical checks and a separate readiness/evidence section.
+When `restauranteur/cogs.md` is present, it also includes that optional cost-evidence report without changing the numerical verdict.
+Retain the report's sources, accounting basis, period, missing ingredients, and coverage limits; a complete document does not certify complete costs.
+Use the [COGS skill](../restauranteur-cogs/SKILL.md) to resolve material recipe or inventory-cost gaps before relying on the forecast.
 Edit the source documents and regenerate the plan instead of manually editing the generated report.
 Preserve meaningful disagreements between the board, guest research, financial scenario and service plan.
 

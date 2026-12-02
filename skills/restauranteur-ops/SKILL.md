@@ -29,6 +29,8 @@ For the relevant menu items or production families, define:
 
 Make unknown shelf life or holding limits a verification task, not an invented number.
 Link recipe versions to the costing model so a portion or supplier change triggers a cost review.
+Use the [COGS skill](../restauranteur-cogs/SKILL.md) to verify CafeTally recipe costs, receipt mappings, and ingredient coverage before carrying the change into pricing or finance.
+Keep proposed corrections separate from live inventory or recipe writes, and verify authorized changes against the resulting CafeTally records.
 
 ## Plan purchasing and stock
 
@@ -38,6 +40,7 @@ Set par and reorder proposals from demand by daypart, usable on-hand stock, sche
 Explain the assumptions behind any buffer and revise them using actual stockouts and waste.
 Separate spoilage, overproduction, portion variance, and unrecorded consumption in the waste log.
 Define who checks deliveries, rejects unsuitable goods, records counts, and places orders.
+Use consistent units, valuation, locations, and count cutoffs for opening and closing inventory so `$restauranteur-cogs` can distinguish purchases from period consumption.
 
 ## Check service capacity and staffing
 

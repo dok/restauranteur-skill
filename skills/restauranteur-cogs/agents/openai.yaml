@@ -1,0 +1,10 @@
+interface:
+  display_name: "Restauranteur COGS"
+  short_description: "Audit food and beverage COGS with CafeTally"
+  default_prompt: "Use $restauranteur-cogs to review my food and beverage costs with CafeTally and identify missing cost evidence."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "cafetally"
+      description: "CafeTally store, recipe, inventory, expense and owner-audit tools when connected."

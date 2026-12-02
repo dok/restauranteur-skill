@@ -168,6 +168,23 @@ class VerdictTests(unittest.TestCase):
             self.assertIn('readiness to open', text)
             self.assertIn('cash proxy', text)
 
+    def test_optional_cogs_evidence_is_preserved_without_certifying_costs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            (path / 'numbers.json').write_text(json.dumps(fixture()))
+            baseline, without_cogs = PLAN.compile_plan(path)
+            self.assertNotIn('Missing cogs', without_cogs)
+            evidence = '# COGS audit\n\nCurrent recipe estimate only; invoice coverage is partial.\n'
+            (path / 'cogs.md').write_text(evidence)
+            label, with_cogs = PLAN.compile_plan(path)
+            self.assertEqual(label, baseline)
+            self.assertIn('Current recipe estimate only; invoice coverage is partial.', with_cogs)
+            losing = fixture()
+            losing['price'] = 1
+            (path / 'numbers.json').write_text(json.dumps(losing))
+            (path / 'cogs.md').write_text('# COGS audit\n\nRecipe costs verified.\n')
+            self.assertEqual(PLAN.compile_plan(path)[0], 'Not yet')
+
 
 if __name__ == '__main__':
     unittest.main()

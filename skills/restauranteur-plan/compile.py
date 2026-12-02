@@ -17,6 +17,7 @@ SECTIONS = [
     ('board.md', 'Board review', 'restauranteur-board'),
     ('competitors.md', 'Local competition', 'restauranteur-competitors'),
     ('panel/results.md', 'Simulated guest research', 'restauranteur-consumer'),
+    ('cogs.md', 'COGS and cost evidence', 'restauranteur-cogs'),
     ('pricing.md', 'Menu pricing', 'restauranteur-pricing'),
     ('offer.md', 'Menu and offer', 'restauranteur-offer'),
     ('cfo.md', 'Operating projections', 'restauranteur-cfo'),
@@ -26,6 +27,7 @@ SECTIONS = [
     ('ops.md', 'Service operations', 'restauranteur-ops'),
     ('launch.md', 'Opening plan', 'restauranteur-launch'),
 ]
+OPTIONAL_SECTIONS = {'cogs.md'}
 
 
 def _load_unit_economics():
@@ -133,14 +135,14 @@ def compile_plan(directory):
         section = _read(d / filename)
         if section:
             lines += [f'## {heading}', '', _strip_h1(section), '']
-        else:
+        elif filename not in OPTIONAL_SECTIONS:
             missing.append((heading, skill))
     lines += ['## Readiness and evidence gaps', '',
               'A document being present does not verify its claims or close its outstanding conditions.',
               'Review real paid demand, supplier quotes, recipe yields, staffing, cash timing, lease constraints and local approvals before committing to an opening.', '']
     lines += [f'- Missing {heading.lower()}: ${skill}.' for heading, skill in missing]
     if not missing:
-        lines.append('- All plan sections exist; confirm the unresolved conditions within them.')
+        lines.append('- All required plan sections exist; confirm the unresolved conditions within them.')
     lines += ['', 'The projections assume constant unit economics and sales mix.',
               'Re-cost the model when recipes, channels, wages, capacity or sales mix change.']
     return label, '\n'.join(lines) + '\n'

@@ -9,6 +9,11 @@ Build a financial scenario the operator can trace to recipes, invoices, schedule
 Read `restauranteur/idea.md`, pricing, offer and operations outputs when available.
 Ask for missing location, currency, service format, sales unit and costs that materially change the answer.
 Separate confirmed inputs, estimates and unresolved inputs in `restauranteur/cfo-sources.md`.
+Read the [COGS skill](../restauranteur-cogs/SKILL.md) when recipe costs, purchase evidence, or inventory consumption need investigation before forecasting.
+Use `restauranteur/cogs.md` and `restauranteur/cogs-sources.md` when available, retaining their cost basis, period, currency, source dates, and completeness limits.
+With CafeTally connected, use its canonical product-cost calculations and evidence instead of maintaining a second recipe-cost engine.
+Only carry a complete, applicable per-item or per-check cost into the forecast; missing or partial COGS remains unresolved rather than becoming zero.
+Treat current recipe cost as a forecast input, not proof of historical inventory consumption or actual profitability.
 
 For a narrow operating decision, compare the proposed service with its actual baseline before building an annual forecast.
 Record changes in paid checks, menu mix, contribution, displaced full-price purchases, incremental labor, waste and cash exposure by daypart.
