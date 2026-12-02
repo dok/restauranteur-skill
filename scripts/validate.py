@@ -7,11 +7,17 @@ from pathlib import Path
 import re
 import sys
 
+from package import sync_metadata
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def validate():
     errors = []
+    try:
+        sync_metadata(ROOT)
+    except (OSError, ValueError, KeyError) as error:
+        errors.append(str(error))
     skills = sorted((ROOT / "skills").glob("*/SKILL.md"))
     if len(skills) != 13:
         errors.append(f"Expected the coordinating skill and 12 companions, found {len(skills)}.")

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Start here",
+      "description": "Choose the next decision for your food business.",
+      "skills": ["restauranteur", "restauranteur-board"]
+    },
+    {
+      "title": "Costs and pricing",
+      "description": "Connect recipe costs, menu prices, and break-even.",
+      "skills": ["restauranteur-cogs", "restauranteur-pricing", "restauranteur-offer", "restauranteur-cfo"]
+    },
+    {
+      "title": "Guests and growth",
+      "description": "Research alternatives, explore guest objections, and plan acquisition.",
+      "skills": ["restauranteur-competitors", "restauranteur-consumer", "restauranteur-marketing", "restauranteur-brand"]
+    },
+    {
+      "title": "Operations and opening",
+      "description": "Plan staffing, service, a paid pilot, and the business plan.",
+      "skills": ["restauranteur-ops", "restauranteur-launch", "restauranteur-plan"]
+    }
+  ]
+}

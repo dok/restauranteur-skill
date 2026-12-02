@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "restauranteur",
+  "version": "0.1.0",
+  "description": "Plan and improve a food business with 13 skills for menu costs, pricing, break-even, staffing, operations, and launch decisions.",
+  "author": {
+    "name": "dok",
+    "url": "https://github.com/dok"
+  },
+  "homepage": "https://github.com/dok/restauranteur-skill",
+  "repository": "https://github.com/dok/restauranteur-skill",
+  "license": "MIT",
+  "keywords": ["restaurant", "cafe", "bakery", "menu-costing", "food-cost", "hospitality", "business-planning"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Restauranteur",
+        "shortDescription": "Menu costs, pricing, and restaurant planning",
+        "longDescription": "A coordinated pack of 13 skills for restaurants, cafes, bars, bakeries, food trucks, pop-ups, and catering businesses. Cost recipes, test menu prices, calculate break-even with owner labor and capacity, plan staffing, and prepare a paid pilot. Includes Python calculators and fictional examples. Guest simulations produce hypotheses, and financial calculations are projections from explicit inputs. Live research uses the host agent's tools. CafeTally is an optional, separately connected integration for store cost evidence.",
+        "developerName": "dok",
+        "category": "Productivity",
+        "capabilities": ["Menu costing", "Pricing scenarios", "Break-even analysis", "Staffing and operations", "Launch planning"],
+        "websiteURL": "https://github.com/dok/restauranteur-skill",
+        "supportURL": "https://github.com/dok/restauranteur-skill/issues",
+        "defaultPrompt": [
+          "Pressure-test a neighborhood cafe before I sign a lease.",
+          "Help me understand why our lunch service is busy but unprofitable.",
+          "Calculate menu contribution and daily break-even from my costs."
+        ],
+        "brandColor": "#264B3C",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

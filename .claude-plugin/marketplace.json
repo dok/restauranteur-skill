@@ -1,0 +1,13 @@
+{
+  "name": "dok-restauranteur",
+  "owner": {
+    "name": "dok",
+    "url": "https://github.com/dok"
+  },
+  "plugins": [
+    {
+      "name": "restauranteur",
+      "source": "./"
+    }
+  ]
+}

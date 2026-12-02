@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Restauranteur serving dome">
+  <rect width="512" height="512" rx="112" fill="#264B3C"/>
+  <g fill="none" stroke="#FFF3D7" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M112 314a144 144 0 0 1 288 0"/>
+    <path d="M96 338h320M144 378h224M256 170v-30M236 140h40"/>
+  </g>
+</svg>
